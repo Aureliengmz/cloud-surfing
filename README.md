@@ -4,7 +4,7 @@ Fly through photorealistic, real-time volumetric clouds in your browser: golden 
 
 **[Live demo](https://aureliengmz.github.io/cloud-surfing/)** · drag to steer · scroll to change speed · settings top-right
 
-[![Cloud Surfing: click to watch the video](media/hero.jpg)](media/cloud-surfing.mp4)
+[![Cloud Surfing: click to watch the video](media/sunset.jpg)](media/cloud-surfing.mp4)
 
 ▶ [Watch the video](media/cloud-surfing.mp4) (a sunset flight through towering cumulus, with sound)
 
