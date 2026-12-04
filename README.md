@@ -4,9 +4,11 @@ Fly through photorealistic, real-time volumetric clouds in your browser: golden 
 
 **[Live demo](https://aureliengmz.github.io/cloud-surfing/)** · drag to steer · scroll to change speed · settings top-right
 
-![Cloud Surfing](media/hero.jpg)
+[![Cloud Surfing: click to watch the video](media/hero.jpg)](media/cloud-surfing.mp4)
 
-**Size:** one `index.html` of **723 KB** (428 KB gzipped). More than half of it is images embedded in the file: the ground (public-domain NASA imagery), the app icons and the credit badge. The code itself, renderer and sound together, is **about 250 KB** (86 KB gzipped). Nothing is loaded from anywhere else.
+▶ [Watch the video](media/cloud-surfing.mp4) (a sunset flight through towering cumulus, with sound)
+
+**Size:** one `index.html` of **723 KB** (428 KB gzipped). More than half of it is images embedded in the file: the ground (public-domain NASA imagery), the app icons and the credit badge. The code itself, renderer and sound together, is **about 250 KB** (86 KB gzipped). Nothing is loaded from anywhere else. The video and image in `media/` are only for this README.
 
 ## Run
 
